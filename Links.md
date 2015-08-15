@@ -1,0 +1,4 @@
+* Environments for Java-ML: http://machinelearningmastery.com/java-machine-learning/
+* Magic Sea Weed API: http://magicseaweed.com/developer/forecast-api
+* Weka Wiki: http://weka.wikispaces.com/
+* A simple ML example in Java: http://www.programcreek.com/2013/01/a-simple-machine-learning-example-in-java/
