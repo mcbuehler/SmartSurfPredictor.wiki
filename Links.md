@@ -3,4 +3,4 @@
 * Weka Wiki: http://weka.wikispaces.com/
 * A simple ML example in Java: http://www.programcreek.com/2013/01/a-simple-machine-learning-example-in-java/
 * seems very useful for requests to the api and parsing the json:
-** https://developers.google.com/api-client-library/java/google-http-java-client/setup
+ https://developers.google.com/api-client-library/java/google-http-java-client/setup
