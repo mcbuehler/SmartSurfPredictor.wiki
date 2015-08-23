@@ -4,3 +4,5 @@
 * A simple ML example in Java: http://www.programcreek.com/2013/01/a-simple-machine-learning-example-in-java/
 * seems very useful for requests to the api and parsing the json:
  https://developers.google.com/api-client-library/java/google-http-java-client/setup
+
+* Weather icon number. Absolute URL to weather icons. http://cdnimages.magicseaweed.com/30×30/{{ICON NUMBER}}.png.
